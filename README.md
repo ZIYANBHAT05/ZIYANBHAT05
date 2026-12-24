@@ -1,7 +1,7 @@
 
 Hey, I'm ZIYAN BHAT 
 
-B.Tech AI/ML Student | AI & Deep Learning |ROS2 | PYTORCH | Computer Vision | Blockchain | IoT | Cybersecurity|VR Developer 
+B.Tech AI/ML Student | AI & Deep Learning |ROS2 | PYTORCH | Computer Vision | Blockchain | Langchain | IoT | Cybersecurity|VR Developer 
 
 I'm a B.Tech student in Artificial Intelligence & Machine Learning interested in building intelligent systems that connect AI with real-world problems.
 
